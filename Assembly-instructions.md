@@ -33,6 +33,7 @@ The lens has a flat side and a curved side. The curved side should be facing up.
 
 Next, we are going to delicately pull the wires in the electronics case so that there is no slack. 
 Note the position of the notch (blue arrow):
+
 ![](https://github.com/pgrandin/cellscopes/blob/master/docs/pictures/Photo-2021-03-14-15-33-09_6566.png?raw=true)
 
 The wires should not be visible once the LEDs assembly is on top of the rotating arm.
