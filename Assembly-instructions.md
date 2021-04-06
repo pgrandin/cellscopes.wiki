@@ -40,6 +40,7 @@ Next, use 2x 10mm M3 screws to secure the lens cover in place:
 ![](https://github.com/pgrandin/cellscopes/blob/master/docs/pictures/Photo-2021-03-14-15-34-23_6569.png?raw=true)
 
 Next, insert the rocker switch. It is held by friction only, so it's a bit tight but you should be able to clip it without breaking the case:
+
 ![](https://github.com/pgrandin/cellscopes/blob/master/docs/pictures/Photo-2021-03-14-15-40-42_6570.png?raw=true)
 
 Next, pull the wires so that there is no slack in the channel, then cut the red wire like so:
