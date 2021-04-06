@@ -19,9 +19,11 @@ Then solder the wires like this:
 ![](https://github.com/pgrandin/cellscopes/blob/master/docs/pictures/Photo-2021-03-14-15-29-49_6561.png?raw=true)
 
 The end result should look like this:
+
 ![](https://github.com/pgrandin/cellscopes/blob/master/docs/pictures/Photo-2021-03-14-15-30-59_6562.png?raw=true)
 
 Next you can clip the 2 parts of the rotating arm together.
+
 ![](https://github.com/pgrandin/cellscopes/blob/master/docs/pictures/Photo-2021-03-14-15-31-52_6564.png?raw=true)
 
 Insert the rotating arm on the assembly, and delicately insert the lens in the center of the resulting assembly (blue arrow):
